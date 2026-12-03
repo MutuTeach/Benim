@@ -223,6 +223,8 @@ ul.clean.no li::before{content:"✕";color:#f87171}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;font-size:14px;font-weight:600}
 .chip{padding:8px 14px;border-radius:99px;border:1px solid var(--line2);color:#c3c9d1;background:transparent;font:inherit;font-weight:600;cursor:pointer}
 .chip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.chip .cn{margin-left:7px;font-size:12px;font-weight:600;opacity:.55}
+@media(max-width:640px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-16px;margin-right:-16px;padding:0 16px}.chips::-webkit-scrollbar{display:none}.chip{flex:0 0 auto}}
 .blog-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 .blog-list .card{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:22px;color:var(--text)}
 .blog-list .card.hide{display:none}
@@ -340,7 +342,7 @@ footer a{display:inline-block;padding:8px 0}
 <!-- seo-title-en: Client follow-up as a forex IB: the missing conversation -->
 <!-- seo-title-pt: Follow-up de clientes como IB de forex: a conversa que falta -->
       <a class="back" href="/pt/blog/">← Voltar ao blog</a>
-      <div class="kicker">Follow-up</div>
+      <div class="kicker">Retenção</div>
       <h1 class="ptitle">As suas melhores comissões estão em uma conversa que você não está tendo</h1>
       <div class="pmeta"><span>Umut Simsek</span><span>·</span><span>5 de setembro de 2026</span><span>·</span><span>3 min de leitura</span></div>
       <p class="plead">A maioria dos IBs não perde clientes. Perde <b>leads que já tinha</b>: pessoas que escreveram, perguntaram, mostraram interesse… e para as quais se escreveu uma vez, talvez duas, e nunca mais. O follow-up é a parte do trabalho do IB que mais deixa comissões na mesa.</p>

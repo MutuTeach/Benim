@@ -244,6 +244,8 @@ ul.clean.no li::before{content:"✕";color:#f87171}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;font-size:14px;font-weight:600}
 .chip{padding:8px 14px;border-radius:99px;border:1px solid var(--line2);color:#c3c9d1;background:transparent;font:inherit;font-weight:600;cursor:pointer}
 .chip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.chip .cn{margin-left:7px;font-size:12px;font-weight:600;opacity:.55}
+@media(max-width:640px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-16px;margin-right:-16px;padding:0 16px}.chips::-webkit-scrollbar{display:none}.chip{flex:0 0 auto}}
 .blog-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 .blog-list .card{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:22px;color:var(--text)}
 .blog-list .card.hide{display:none}
@@ -770,10 +772,15 @@ footer a{display:inline-block;padding:8px 0}
     </div>
     <div class="chips reveal" id="chips"><button type="button" class="chip on" data-tag="*"><span>All</span></button></div>
     <div class="blog-list reveal" id="blog-list" data-lim>
+      <a class="card" href="/en/blog/reactivar-clientes/">
+        <h3>How to reactivate inactive clients as a forex IB: the message that works</h3>
+        <p>How to reactivate inactive clients as a forex IB: why <span class="q">&#8220;</span>How are you doing?<span class="q">&#8221;</span> doesn&#39;t work, what to include and an example to write today.</p>
+        <div class="bmeta"><span>December 3, 2026</span><span>&#183;</span><span>3 min</span><span>&#183;</span><span class="tag">Retention</span></div>
+      </a>
                   <a class="card" href="/en/blog/sub-ib/">
         <h3>What is a sub-IB in forex and when does it make sense to have one?</h3>
         <p>What a sub-IB in forex is, what it is not, who can be one and why the choice matters more than the audience. No income promises.</p>
-        <div class="bmeta"><span>November 29, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Fundamentals</span></div>
+        <div class="bmeta"><span>November 29, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Getting started</span></div>
       </a>
       <a class="card" href="/en/blog/comunidad-de-trading/">
         <h3>Forex community on Telegram or WhatsApp: a guide for IBs</h3>
@@ -783,22 +790,22 @@ footer a{display:inline-block;padding:8px 0}
       <a class="card" href="/en/blog/cuanto-gana-un-ib/">
         <h3>How much does a forex IB earn: what decides the figure</h3>
         <p>How much a forex IB earns does not depend on the commission rate. It depends on how many clients stay active and how long they stay. No figures, no promises.</p>
-        <div class="bmeta"><span>November 21, 2026</span><span>&#183;</span><span>3 min</span><span>&#183;</span><span class="tag">Fundamentals</span></div>
+        <div class="bmeta"><span>November 21, 2026</span><span>&#183;</span><span>3 min</span><span>&#183;</span><span class="tag">Getting started</span></div>
       </a>
       <a class="card" href="/en/blog/crecer-como-ib/">
         <h3>How to grow as an IB: starting out or already established</h3>
         <p>How to grow as an IB depends on where you are. If you are starting out, you are missing a list of people. If you already are one, stop losing those who came in.</p>
-        <div class="bmeta"><span>November 11, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Fundamentals</span></div>
+        <div class="bmeta"><span>November 11, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Getting started</span></div>
       </a>
       <a class="card" href="/en/blog/afiliado-de-forex/">
         <h3>Making money online with forex without being a trader: being an affiliate</h3>
         <p>Making money online with forex without being a trader is possible as a broker affiliate, but it is neither fast nor effortless. This is how the job works inside.</p>
-        <div class="bmeta"><span>November 8, 2026</span><span>&#183;</span><span>3 min</span><span>&#183;</span><span class="tag">Fundamentals</span></div>
+        <div class="bmeta"><span>November 8, 2026</span><span>&#183;</span><span>3 min</span><span>&#183;</span><span class="tag">Getting started</span></div>
       </a>
       <a class="card" href="/en/blog/primera-campana/">
         <h3>Method wasn&#39;t what was missing. A campaign was</h3>
         <p>An IB who practises role play with me closed the month with 102 FTDs, four times his previous month. How to run a campaign as an IB: the three decisions we made in half an hour.</p>
-        <div class="bmeta"><span>November 8, 2026</span><span>&#183;</span><span>3 min</span><span>&#183;</span><span class="tag">Campaigns</span></div>
+        <div class="bmeta"><span>November 8, 2026</span><span>&#183;</span><span>3 min</span><span>&#183;</span><span class="tag">Lead generation</span></div>
       </a>
       <a class="card" href="/en/blog/retener-clientes/">
         <h3>Retaining clients starts inside</h3>
@@ -818,17 +825,17 @@ footer a{display:inline-block;padding:8px 0}
       <a class="card" href="/en/blog/diferenciarte-como-ib/">
         <h3>Why a client chooses you and not another IB</h3>
         <p>Your client almost never compares you to another IB: they compare you to doing nothing. How to differentiate yourself as an IB when everything you could put in an ad your competition already has.</p>
-        <div class="bmeta"><span>October 5, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Differentiation</span></div>
+        <div class="bmeta"><span>October 5, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Lead generation</span></div>
       </a>
       <a class="card" href="/en/blog/tres-errores-semana/">
         <h3>Three mistakes I see every week when talking to a client</h3>
         <p>Three real conversations, three mistakes in talking to a client that show up in no metric: closing with no next step, answering the first sentence, and over-promising. All three are fixed by changing one sentence.</p>
-        <div class="bmeta"><span>September 30, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Conversations</span></div>
+        <div class="bmeta"><span>September 30, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Lead generation</span></div>
       </a>
       <a class="card" href="/en/blog/automatizar-tu-trabajo/">
         <h3>Your client knows when it wasn&#39;t you who wrote</h3>
         <p>Nobody tells you they noticed you didn&#39;t write that message; they just reply differently. How to automate your work as an IB without touching the relationship, and the three moments that never leave your hands.</p>
-        <div class="bmeta"><span>September 30, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Empathy</span></div>
+        <div class="bmeta"><span>September 30, 2026</span><span>&#183;</span><span>2 min</span><span>&#183;</span><span class="tag">Systems</span></div>
       </a>
       <a class="card" href="/en/blog/empezar-sin-dejar-trabajo/">
         <h3>How to start as an IB without quitting your job</h3>
@@ -838,7 +845,7 @@ footer a{display:inline-block;padding:8px 0}
       <a class="card" href="/en/blog/role-play/">
         <h3>Why we practise with role play before you talk to a client</h3>
         <p>Two IBs with the same material get different results: one has used it under pressure and the other has only read it. Why role play for IBs isn&#39;t an extra, and what happens in a session.</p>
-        <div class="bmeta"><span>September 21, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Practice</span></div>
+        <div class="bmeta"><span>September 21, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Role play</span></div>
       </a>
       <a class="card" href="/en/blog/primer-mensaje/">
         <h3>Why nobody replies to your first message</h3>
@@ -853,22 +860,22 @@ footer a{display:inline-block;padding:8px 0}
       <a class="card" href="/en/blog/cinco-errores/">
         <h3>Five mistakes I see in IBs who don&#39;t grow</h3>
         <p>Common IB mistakes don&#39;t hurt on the day you make them: they get charged later. Five I see repeating in stuck portfolios — and none of them feels like a mistake while you&#39;re making it.</p>
-        <div class="bmeta"><span>September 19, 2026</span><span>·</span><span>4 min</span><span>·</span><span class="tag">Mistakes</span></div>
+        <div class="bmeta"><span>September 19, 2026</span><span>·</span><span>4 min</span><span>·</span><span class="tag">Retention</span></div>
       </a>
       <a class="card" href="/en/blog/que-es-un-ib/">
         <h3>What is an IB and how do they actually make money?</h3>
         <p>If you look up what an IB in forex is, the usual answer is correct and useless: it doesn’t explain where the money comes from or what you have to do for it to exist. This is the honest version: the commission, what an IB is not, and the four parts of the job.</p>
-        <div class="bmeta"><span>September 18, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Fundamentals</span></div>
+        <div class="bmeta"><span>September 18, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Getting started</span></div>
       </a>
       <a class="card" href="/en/blog/apoyo-del-broker/">
         <h3>If the broker says no, do you close your business?</h3>
         <p>A broker&#39;s marketing support comes after results, not before. What a broker actually gives you, why that isn&#39;t what sets you apart, and the four things you can build without anyone&#39;s approval.</p>
-        <div class="bmeta"><span>September 14, 2026</span><span>·</span><span>4 min</span><span>·</span><span class="tag">Autonomy</span></div>
+        <div class="bmeta"><span>September 14, 2026</span><span>·</span><span>4 min</span><span>·</span><span class="tag">Mindset</span></div>
       </a>
       <a class="card" href="/en/blog/constancia/">
         <h3>Consistency doesn&#39;t break from lack of willpower</h3>
         <p><span class="q">“</span>Be consistent<span class="q">”</span> is the most repeated advice in the IB business, and the most useless. Consistency breaks at four specific, predictable moments — and when it comes to being consistent as an IB, that&#39;s the only thing that matters.</p>
-        <div class="bmeta"><span>September 12, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Consistency</span></div>
+        <div class="bmeta"><span>September 12, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Mindset</span></div>
       </a>
             <a class="card" href="/en/blog/buen-mes-no-es-negocio/">
         <h3>A good month isn&#39;t a business: what separates an IB from a business owner</h3>
@@ -881,25 +888,21 @@ footer a{display:inline-block;padding:8px 0}
         <div class="bmeta"><span>8 de septiembre de 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Lead generation</span></div>
       </a>
       <a class="card" href="/en/blog/memoria/">
-        <span class="bnum">1</span>
         <h3>Your business can't depend on your memory</h3>
         <p>If your IB business stops when you stop, you don't have a business: you have a job. Why WhatsApp isn't a system, what systematizing really means, and the question that reveals whether you've already outgrown your memory.</p>
         <div class="bmeta"><span>September 7, 2026</span><span>·</span><span>4 min</span><span>·</span><span class="tag">Systems</span></div>
       </a>
       <a class="card" href="/en/blog/seguimiento/">
-        <span class="bnum">2</span>
         <h3>Your best commissions are in a conversation you're not having</h3>
         <p>Most IBs don't lose clients: they lose leads they already had. Why a lead doesn't reply, what abandoning one costs you, and how to follow up without pressuring.</p>
-        <div class="bmeta"><span>September 5, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Follow-up</span></div>
+        <div class="bmeta"><span>September 5, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Retention</span></div>
       </a>
       <a class="card" href="/en/blog/fundador/">
-        <span class="bnum">3</span>
         <h3>Why I founded the first academy for IBs in Latin America</h3>
         <p>For years I saw the same scene: an IB with talent, a community, drive… and completely alone. Why I built IB ACADEMY, what it is and what it isn't.</p>
-        <div class="bmeta"><span>September 4, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Origin</span></div>
+        <div class="bmeta"><span>September 4, 2026</span><span>·</span><span>3 min</span><span>·</span><span class="tag">Getting started</span></div>
       </a>
       <a class="card" href="/en/blog/por-que-retiran/">
-        <span class="bnum">4</span>
         <h3>Why your clients deposit and withdraw within days</h3>
         <p>Almost no IB loses clients to bad luck. The three real reasons a client leaves in the first days —and the question that reframes the whole problem.</p>
         <div class="bmeta"><span>September 3, 2026</span><span>·</span><span>4 min</span><span>·</span><span class="tag">Retention</span></div>
@@ -1025,8 +1028,8 @@ footer a{display:inline-block;padding:8px 0}
   }
   /* blog: filtro por etiqueta */
   var chips=document.getElementById('chips'),cards=[].slice.call(document.querySelectorAll('#blog-list .card'));
-  var seen={};cards.forEach(function(c){var t=c.querySelector('.tag');if(!t)return;var es=t.querySelector('.es'),en=t.querySelector('.en'),pt=t.querySelector('.pt');var k=(es?es.textContent:t.textContent).trim();if(seen[k])return;seen[k]=1;
-    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('data-tag',k);b.innerHTML=''+(en?en.textContent.trim():k)+''+(pt?''+pt.textContent.trim()+'':'');chips.appendChild(b)});
+  var ORD=['Empezar','Captación','Retención','Sistemas','Mentalidad','Role play'],seen={};cards.forEach(function(c){var t=c.querySelector('.tag');if(!t)return;var es=t.querySelector('.es'),en=t.querySelector('.en'),pt=t.querySelector('.pt');var k=(es?es.textContent:t.textContent).trim();if(seen[k]){seen[k].n++;return}seen[k]={n:1,en:en?en.textContent.trim():k,pt:pt?pt.textContent.trim():''}});
+    Object.keys(seen).sort(function(a,b){var x=ORD.indexOf(a),y=ORD.indexOf(b);return (x<0?99:x)-(y<0?99:y)}).forEach(function(k){var s=seen[k],b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('data-tag',k);b.innerHTML=''+s.en+''+(s.pt?''+s.pt+'':'')+'<span class="cn">'+s.n+'</span>';chips.appendChild(b)});
   chips.addEventListener('click',function(ev){var b=ev.target.closest('.chip');if(!b)return;var k=b.getAttribute('data-tag');
     chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b)});var bl=document.getElementById('blog-list'),bm=document.getElementById('blog-more');if(k==='*'){bl.setAttribute('data-lim','')}else{bl.removeAttribute('data-lim')}if(bm)bm.hidden=(k!=='*');
     cards.forEach(function(c){var t=c.querySelector('.tag .es')||c.querySelector('.tag');c.classList.toggle('hide',k!=='*'&&(t?t.textContent.trim():'')!==k)})});
