@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etapa 2 · Storyboard</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0b0d;--panel:#111317;--text:#e1e4e8;--muted:#a3abb5;--gold:#e6c77f;--green:#3ecf8e;--line:#1f2328;--gray:#2a2e35}
+*{box-sizing:border-box}
+body{margin:0;background:#050607;color:var(--text);font-family:'DM Sans',system-ui,sans-serif}
+main{max-width:1200px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:1.4rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 22px;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+.cap{font-size:.8rem;color:var(--muted);margin-top:6px}
+.cap b{color:var(--text)}
+.f{position:relative;aspect-ratio:16/9;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6% 8%}
+.av{position:absolute;right:4%;bottom:6%;width:15%;aspect-ratio:1;border-radius:50%;background:url(p.jpg) center/cover;border:2px solid var(--gold)}
+.tag{position:absolute;left:4%;top:6%;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.sb{position:absolute;left:0;right:0;bottom:5%;text-align:center;font-size:.62rem;color:#fff}
+.sb span{background:rgba(0,0,0,.6);padding:2px 6px;border-radius:3px}
+.h{font-weight:800;line-height:1.1;text-align:center}
+.gold{color:var(--gold)} .green{color:var(--green)}
+/* 1 */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;width:70%}
+.cal i{aspect-ratio:1;background:var(--panel);border:1px solid var(--line);border-radius:3px}
+.cal i.off{background:var(--gray)}
+.cal i.today{background:#1a1c20;border-color:var(--gold);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:.45rem;color:var(--gold);font-weight:700;white-space:nowrap}
+/* 2 */
+.funnel{display:flex;align-items:center;gap:10px;margin-top:10px}
+.n{font-size:2rem;font-weight:800;color:var(--gold);line-height:1}
+.n small{display:block;font-size:.5rem;color:var(--muted);font-weight:600;letter-spacing:.05em}
+.arr{color:var(--muted)}
+.ex{position:absolute;right:4%;top:6%;font-size:.55rem;color:var(--muted);border:1px solid var(--line);padding:1px 5px;border-radius:3px}
+/* 3 chain */
+.chain{display:flex;gap:2px;align-items:center;margin-top:12px}
+.chain i{width:34px;height:18px;border:3px solid var(--gold);border-radius:10px}
+.chain i.br{border-color:#c0504d;border-style:dashed}
+.cards{display:flex;gap:6px;margin-top:10px;max-width:72%}
+.cards span{font-size:.55rem;background:var(--panel);border:1px solid var(--line);padding:4px 6px;border-radius:4px}
+/* 4 monday */
+.mon{width:62%;margin-top:8px}
+.mon div{display:flex;gap:8px;align-items:center;font-size:.62rem;padding:3px 6px;margin-bottom:3px;border-left:3px solid var(--green);background:var(--panel);border-radius:3px}
+.mon b{color:var(--green);width:34px}
+/* 6 notes */
+.note{width:46%;background:#16181c;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:8px;font-size:.62rem}
+.note div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:3px 0}
+.note div:last-child{border:0}
+.note .w{color:var(--gold)}
+/* 7 */
+.final{font-size:1.15rem}
+.brand{margin-top:10px;font-size:.6rem;letter-spacing:.15em;color:var(--muted)}
+/* thumb */
+.thumb{flex-direction:row;justify-content:flex-start;gap:6%;padding:0 6%}
+.thumb .big{font-size:7rem;font-weight:800;color:var(--gold);line-height:1}
+.thumb .t{position:relative;z-index:1;max-width:44%;font-size:1.3rem;font-weight:800;line-height:1.1}
+.thumb .pic{position:absolute;right:0;bottom:0;width:34%;height:100%;background:url(p.jpg) center/cover;-webkit-mask-image:linear-gradient(to right,transparent,#000 30%)}
+</style>
+</head>
+<body>
+<main>
+<h1>La disciplina diaria · Storyboard</h1>
+<p class="sub">Estilo propuesto: el mismo de Etapa 1. Fondo oscuro, dorado para el problema, verde para los pasos, retrato pequeño en la esquina, subtítulos abajo.</p>
+<div class="grid">
+
+<div><div class="f"><span class="tag">0:00 · Gancho</span>
+<div class="h gold" style="font-size:1.5rem;margin-bottom:10px">Un día en cero parece gratis</div>
+<div class="cal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i class="today">Hoy: 0</i><i></i><i></i><i></i></div>
+<div class="av"></div><div class="sb"><span>Nadie lo nota. Nada duele.</span></div></div>
+<div class="cap"><b>1 · Kanca:</b> takvimde bir gün sessizce griye döner.</div></div>
+
+<div><div class="f"><span class="tag">0:10 · El precio</span><span class="ex">ejemplo</span>
+<div class="h gold" style="font-size:1.3rem">Lo que cuesta un día en cero</div>
+<div class="funnel"><div class="n">20<small>CONVERSACIONES</small></div><span class="arr">→</span><div class="n">3<small>REGISTROS</small></div><span class="arr">→</span><div class="n">1<small>PRIMER DEPÓSITO</small></div></div>
+<div class="av"></div><div class="sb"><span>Tres días así al mes: sesenta conversaciones perdidas.</span></div></div>
+<div class="cap"><b>2 · Bedel:</b> 20 → 3 → 1 sayacı, sayılar sesle birlikte düşer.</div></div>
+
+<div><div class="f"><span class="tag">0:45 · Dónde se rompe</span>
+<div class="h gold" style="font-size:1.3rem">¿Dónde se rompe la disciplina?</div>
+<div class="chain"><i></i><i></i><i class="br"></i><i></i><i class="br"></i><i></i><i class="br"></i></div>
+<div class="cards"><span>Después de un buen mes</span><span>Un día sin respuestas</span><span>Una semana ausente</span></div>
+<div class="av"></div></div>
+<div class="cap"><b>3 · Kopma anları:</b> her kartta zincirde bir halka çatlar.</div></div>
+
+<div><div class="f"><span class="tag">1:05 · Paso 1</span>
+<div class="h green" style="font-size:1.2rem">1 · Tu número y tu calendario</div>
+<div class="mon"><div><b>09:00</b>Prospección</div><div><b>10:00</b>En vivo</div><div><b>11:00</b>Seguimiento a los nuevos</div><div><b>12:00</b>Reunión de activación</div><div><b>13:00</b>Publicidad</div></div>
+<div class="av"></div></div>
+<div class="cap"><b>4 · Adım 1:</b> pazartesi blokları sesle eş zamanlı yerine oturur.</div></div>
+
+<div><div class="f"><span class="tag">1:50 · Paso 2</span>
+<div class="h green" style="font-size:1.3rem">2 · Tu día mínimo</div>
+<div class="chain" style="margin-top:14px"><i></i><i></i><i style="border-width:2px;width:40px;text-align:center;font-size:.5rem;color:var(--gold);font-style:normal;line-height:12px">5</i><i></i><i class="br" style="text-align:center;font-size:.5rem;color:#c0504d;font-style:normal;line-height:12px">0</i></div>
+<div class="av"></div><div class="sb"><span>Un día flojo mantiene la cadena. Un día en cero la corta.</span></div></div>
+<div class="cap"><b>5 · Adım 2:</b> "5" yazan halka sağlam kalır, "0" yazan kırılır.</div></div>
+
+<div><div class="f"><span class="tag">2:05 · Paso 3</span>
+<div class="h green" style="font-size:1.2rem">3 · Tus cinco números</div>
+<div class="note"><div><span>Personas nuevas</span><span>20</span></div><div><span>Seguimientos</span><span>10</span></div><div><span>Registros</span><span>2</span></div><div class="w"><span>Primeros depósitos</span><span>0</span></div><div><span>Activos</span><span>14</span></div></div>
+<div class="av"></div></div>
+<div class="cap"><b>6 · Adım 3:</b> telefon notu satır satır dolar, en zayıf satır sarı yanar.</div></div>
+
+<div><div class="f"><span class="tag">2:25 · Cierre</span>
+<div class="h final">Un cliente es suerte.<br><span class="gold">Un número diario cumplido es una empresa, y es crecimiento.</span></div>
+<div class="brand">IB ACADEMY · ETAPA 2</div>
+<div class="av"></div></div>
+<div class="cap"><b>7 · Kapanış:</b> slogan kartı, altında marka.</div></div>
+
+<div><div class="f thumb"><div class="big">0</div><div class="t">Un día en cero<br><span class="gold">tiene un precio</span></div><div class="pic"></div></div>
+<div class="cap"><b>Kapak (thumbnail):</b> büyük altın "0", başlık ve portre.</div></div>
+
+</div>
+</main>
+</body>
+</html>
