@@ -540,7 +540,7 @@ footer a{display:inline-block;padding:8px 0}
         </ul>
       </div>
       <div>
-        <form id="lm-form" novalidate>
+        <form id="lm-form" data-home="1" novalidate>
           <input id="lm-n" name="nombre" autocomplete="name" placeholder="Tu nombre" required>
           <select id="lm-p" name="pais" aria-label="País"><option>Colombia</option><option>México</option><option>Perú</option><option>Ecuador</option><option>Chile</option><option>Argentina</option><option>Brasil</option><option>Venezuela</option><option>Bolivia</option><option>Paraguay</option><option>Uruguay</option><option>Guatemala</option><option>Honduras</option><option>El Salvador</option><option>Nicaragua</option><option>Costa Rica</option><option>Panamá</option><option>República Dominicana</option><option>Puerto Rico</option><option>España</option><option>Portugal</option><option>Estados Unidos</option><option>Otro</option></select>
           <input id="lm-c" name="contacto" autocomplete="tel" inputmode="text" placeholder="WhatsApp (con código de país) o e-mail" required>
@@ -1011,7 +1011,7 @@ footer a{display:inline-block;padding:8px 0}
   if(lf){lf.addEventListener('submit',async function(ev){ev.preventDefault();var e=document.getElementById('lm-e'),b=document.getElementById('lm-b');e.textContent='';
     var n=document.getElementById('lm-n').value.trim(),c=document.getElementById('lm-c').value.trim(),p=document.getElementById('lm-p').value;
     if(n.length<2||c.length<5){e.textContent=T3('Escribe tu nombre y un WhatsApp o e-mail.','Write your name and a WhatsApp or e-mail.','Escreva seu nome e um WhatsApp ou e-mail.');return}
-    b.disabled=true;try{var r=await fetch(API+'/lead',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({nombre:n,contacto:c,pais:p})});var j=await r.json();
+    b.disabled=true;try{var r=await fetch(API+'/lead',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({nombre:n,contacto:c,pais:p,origen:location.pathname})});var j=await r.json();
       if(j.ok){if(j.url)document.getElementById('lm-dl').href=j.url;lf.classList.add('done');document.getElementById('lm-ok').classList.add('show')}else{var er=j.error||'Error';if(/^Espera un minuto/.test(er))er=T3(er,'Wait a minute before sending again.','Espere um minuto antes de enviar de novo.');else if(/^Escribe tu nombre/.test(er))er=T3(er,'Write your name and a WhatsApp or e-mail.','Escreva seu nome e um WhatsApp ou e-mail.');e.textContent=er;b.disabled=false}}
     catch(x){e.textContent=T3('Sin conexión. Inténtalo de nuevo.','No connection. Try again.','Sem conexão. Tente novamente.');b.disabled=false}});}
   /* bildirim şeridi: yalnız onaylı gerçek olaylar */
@@ -1062,5 +1062,22 @@ footer a{display:inline-block;padding:8px 0}
   timer=setTimeout(show,FIRST);
 })();
 </script>
-</body>
+<script defer src="/_vercel/insights/script.js"></script><script>(function(){
+var L=(document.documentElement.lang||'es').slice(0,2),P=location.pathname;
+function T(es,en,pt){return L==='en'?en:L==='pt'?pt:es}
+document.querySelectorAll('a[href*="calendly.com/"]').forEach(function(a){try{var u=new URL(a.href);u.searchParams.set('utm_source','umutsimsek.co');u.searchParams.set('utm_medium','web');u.searchParams.set('utm_content',P);a.href=u.toString()}catch(x){}});
+var f=document.getElementById('lm-form');if(!f||f.getAttribute('data-home'))return;
+var n=document.getElementById('lm-n'),c=document.getElementById('lm-c'),p=document.getElementById('lm-p'),e=document.getElementById('lm-e'),b=document.getElementById('lm-b');
+n.placeholder=T('Tu nombre','Your name','Seu nome');c.placeholder=T('WhatsApp (con código de país) o e-mail','WhatsApp (with country code) or e-mail','WhatsApp (com código do país) ou e-mail');
+var API=/^localhost$|^127\./.test(location.hostname)?'https://ib-academy-acceso.nomadmutu.workers.dev':'/acceso';
+f.addEventListener('submit',async function(ev){ev.preventDefault();e.textContent='';
+var nv=n.value.trim(),cv=c.value.trim();
+if(nv.length<2||cv.length<5){e.textContent=T('Escribe tu nombre y un WhatsApp o e-mail.','Write your name and a WhatsApp or e-mail.','Escreva seu nome e um WhatsApp ou e-mail.');return}
+b.disabled=true;
+try{var r=await fetch(API+'/lead',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({nombre:nv,contacto:cv,pais:p.value,origen:P})});var j=await r.json();
+if(j.ok){if(j.url)document.getElementById('lm-dl').href=j.url;f.classList.add('done');document.getElementById('lm-ok').classList.add('show')}
+else{e.textContent=/^Espera/.test(j.error||'')?T(j.error,'Wait a minute before sending again.','Espere um minuto antes de enviar de novo.'):T('Escribe tu nombre y un WhatsApp o e-mail.','Write your name and a WhatsApp or e-mail.','Escreva seu nome e um WhatsApp ou e-mail.');b.disabled=false}}
+catch(x){e.textContent=T('Sin conexión. Inténtalo de nuevo.','No connection. Try again.','Sem conexão. Tente novamente.');b.disabled=false}});
+})();
+</script></body>
 </html>
