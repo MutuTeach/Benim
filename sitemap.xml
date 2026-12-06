@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.umutsimsek.co/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.umutsimsek.co/blog/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.umutsimsek.co/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.umutsimsek.co/blog/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.umutsimsek.co/blog/ingresos-pasivos/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.umutsimsek.co/blog/que-es-ftd/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.umutsimsek.co/blog/reactivar-clientes/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.umutsimsek.co/blog/sub-ib/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -92,4 +93,6 @@
   <url><loc>https://www.umutsimsek.co/pt/blog/seguimiento/</loc><lastmod>2026-09-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.umutsimsek.co/pt/blog/sub-ib/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.umutsimsek.co/pt/blog/tres-errores-semana/</loc><lastmod>2026-09-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.umutsimsek.co/en/blog/ingresos-pasivos/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.umutsimsek.co/pt/blog/ingresos-pasivos/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
 </urlset>
