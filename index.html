@@ -302,7 +302,7 @@ footer{border-top:1px solid #16191d;background:var(--bg2);color:var(--muted2);fo
 /* sayfa modu: menü = bölüm tek başına */
 body.view-mode .trust{display:none}body.view-mode section{padding-top:56px}.menu a.active{color:var(--accent)}
 /* reveal */
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal{opacity:1}
 .reveal.visible{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
@@ -394,7 +394,7 @@ footer a{display:inline-block;padding:8px 0}
       <h1>De Trader a<br><span class="grad">Empresario</span></h1>
       <p class="lead">La academia para IBs (Introducing Brokers) de forex e índices sintéticos: el sistema para conseguir, cuidar y multiplicar tu cartera y convertirla en una empresa que no se detiene cuando tú te detienes.</p>
       <div class="cta-row">
-        <a href="#acceso" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span>Cómo acceder</span></a>
+        <a href="https://calendly.com/umut-weltrade/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span>Agenda tu llamada de 30 min</span></a>
         <a href="#plataforma" class="btn btn-ghost"><span>Ver la plataforma por dentro</span> <span aria-hidden="true">→</span></a>
       </div>
       <div class="stats">
@@ -573,73 +573,15 @@ footer a{display:inline-block;padding:8px 0}
         <h3 style="color:var(--accent);margin-bottom:8px">¿Qué es un role play?</h3>
         <p>Es una simulación: <b>yo hago de cliente y tú de IB</b>. No es una clase ni una charla — es la conversación real, con sus silencios, sus objeciones y sus momentos incómodos. La única diferencia es que aquí equivocarte no te cuesta un cliente.</p>
       </div>
-      <div class="card reveal">
-        <h3 style="color:var(--accent);margin-bottom:8px">¿Por qué funciona?</h3>
-        <p>Puedes leer diez veces el guion perfecto, pero cuando un lead real dice algo que no esperabas, se te olvida todo. <b>Lo que se practica bajo presión sale solo; lo que solo se lee, se improvisa</b> — y cada conversación improvisada es un lead que se enfría.</p>
-      </div>
+      
     </div>
-
-    <h3 class="reveal" style="margin:38px 0 6px;color:var(--gold)">Cómo es una sesión</h3>
-    <div class="card reveal" style="margin-top:12px">
-      <ul class="rp-how" style="margin:0">
-        <li><b>Elegimos el escenario</b> según la etapa en la que estás.</li>
-        <li><b>Primero lo hago yo:</b> ves cómo se maneja.</li>
-        <li><b>Ahora tú:</b> yo soy el cliente, y no te lo pongo fácil.</li>
-        <li><b>Paramos, corrijo dos cosas concretas</b> y repetimos la misma escena.</li>
-      </ul>
-    </div>
-
-    <h3 class="reveal" style="margin:44px 0 6px;color:var(--gold)">Los escenarios, uno por uno</h3>
-    <p class="rp-muted reveal" style="font-size:.92rem;max-width:680px">
-      Cada escenario practica una etapa de la academia. Aquí ves la situación; la técnica se trabaja en la sesión.
-    </p>
 
     <div class="rp-scs">
-      <!-- RP 1 -->
-      <div class="rp-sc reveal">
-        <div>
-          <div class="rp-tag">Practica la Etapa 1</div>
-          <h3>El primer contacto</h3>
-          <p class="out">Abrir una conversación con alguien que no te conoce, diagnosticar en dos preguntas y responder a la desconfianza sin sonar a vendedor.</p>
-        </div>
-        <div class="peek">
-          <span class="plabel">Yo seré este cliente</span>
-          <div class="mchat">
-            <div class="b them">Vi tu anuncio… pero he visto mucha estafa. ¿Esto es una estafa?</div>
-          </div>
-        </div>
-      </div>
 
-      <!-- RP 2 -->
-      <div class="rp-sc reveal">
-        <div>
-          <div class="rp-tag">Practica la Etapa 2</div>
-          <h3>El lead que te dejó en visto</h3>
-          <p class="out">Retomar una conversación que se apagó, sin presionar y sin pedir perdón por escribir. Cuándo insistir, cuándo cambiar el ángulo y cuándo soltar.</p>
-        </div>
-        <div class="peek">
-          <span class="plabel">Yo seré este cliente</span>
-          <div class="mchat">
-            <div class="b them">Ah, ok. Déjame ver y te aviso.</div>
-          </div>
-          <p class="rp-ctx2" style="margin-top:8px">Fue hace seis días. Desde entonces, nada.</p>
-        </div>
-      </div>
 
-      <!-- RP 3a -->
-      <div class="rp-sc reveal">
-        <div>
-          <div class="rp-tag">Practica la Etapa 3</div>
-          <h3>El cliente que acaba de depositar</h3>
-          <p class="out">Los tres primeros días deciden si un cliente se queda. Qué decir el día 1, el día 3 y el día 7, sin recomendar operaciones y sin desaparecer.</p>
-        </div>
-        <div class="peek">
-          <span class="plabel">Yo seré este cliente</span>
-          <div class="mchat">
-            <div class="b them">Ya deposité. ¿Y ahora qué hago?</div>
-          </div>
-        </div>
-      </div>
+
+
+
 
       <!-- RP 3 -->
       <div class="rp-sc reveal">
@@ -656,68 +598,15 @@ footer a{display:inline-block;padding:8px 0}
         </div>
       </div>
 
-      <!-- RP 4 -->
-      <div class="rp-sc reveal">
-        <div>
-          <div class="rp-tag">Practica la Etapa 3</div>
-          <h3>El cliente que se va</h3>
-          <p class="out">Reconocer las señales de fuga y saber qué decir en las primeras 24 horas, antes de que sea tarde.</p>
-        </div>
-        <div class="peek">
-          <span class="plabel">Yo seré este cliente</span>
-          <div class="mchat">
-            <div class="b them">ok</div>
-          </div>
-          <p class="rp-ctx2" style="margin-top:8px">Lleva diez días sin operar. Responde en una palabra.</p>
-        </div>
-      </div>
 
-      <!-- RP 5 -->
-      <div class="rp-sc reveal">
-        <div>
-          <div class="rp-tag">Practica la Etapa 3</div>
-          <h3>Subir de paquete</h3>
-          <p class="out">Hacer evidente el valor del siguiente nivel sin presionar — y reconocer cuándo el cliente todavía no está listo.</p>
-        </div>
-        <div class="peek">
-          <span class="plabel">Yo seré este cliente</span>
-          <div class="mchat">
-            <div class="b them">Estoy bien así. No necesito más.</div>
-          </div>
-        </div>
-      </div>
 
-      <!-- RP 6 -->
-      <div class="rp-sc reveal">
-        <div>
-          <div class="rp-tag">Practica la Etapa 4</div>
-          <h3>Lo que prometiste hace tres semanas</h3>
-          <p class="out">Responder cuando un cliente te recuerda algo que tú ya no recuerdas: sin inventar, sin excusas, y dejando el proceso montado para que no vuelva a pasar.</p>
-        </div>
-        <div class="peek">
-          <span class="plabel">Yo seré este cliente</span>
-          <div class="mchat">
-            <div class="b them">Oye, me ibas a mandar algo, ¿no?</div>
-          </div>
-          <p class="rp-ctx2" style="margin-top:8px">Tú no te acuerdas de qué. El cliente sí.</p>
-        </div>
-      </div>
 
-      <!-- RP 7 -->
-      <div class="rp-sc reveal">
-        <div>
-          <div class="rp-tag">Practica la Etapa 5</div>
-          <h3>Reclutar un sub-IB</h3>
-          <p class="out">Detectar al cliente que puede convertirse en tu socio y proponérselo sin que suene a venta.</p>
-        </div>
-        <div class="peek">
-          <span class="plabel">Yo seré este cliente</span>
-          <div class="mchat">
-            <div class="b them">¿Y yo también podría hacer lo que haces tú?</div>
-          </div>
-        </div>
-      </div>
+
+
+
+
     </div>
+    <p class="reveal" style="margin-top:18px"><a href="/role-play-para-ibs/" style="color:var(--accent);font-weight:600">Ver los 8 escenarios y cómo es una sesión →</a></p>
 
     <div class="rp-foot reveal">
       <b>Sesiones 1 a 1, en vivo y sin grabación.</b> Cada sesión dura <b>30 minutos</b> y trabaja <b>un solo escenario</b>; se agendan en fechas separadas, a medida que avanzas por las etapas. Nadie más escucha: es tu espacio para equivocarte sin que te cueste un cliente.
@@ -979,8 +868,6 @@ footer a{display:inline-block;padding:8px 0}
   <div class="fb"><span>© 2026 IB ACADEMY · Umut Simsek</span><span style="display:flex;gap:22px;flex-wrap:wrap"><a href="#aviso"><span>Aviso de riesgo</span></a><a href="/privacidad/"><span>Privacidad</span></a></span></div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden><div class="ic" id="toast-ic"></div><div><div class="tt" id="toast-t"></div><span class="tm" id="toast-m"></span></div><button class="x" type="button" id="toast-x" aria-label="Cerrar">×</button></div>
-<ul id="ntf-data" hidden><li data-c="g" data-h="https://www.youtube.com/watch?v=1uui6LO3S2M"><i>Nuevo video</i><b>Las 5 etapas, de trader a empresario</b><em>En YouTube · Míralo ahora</em></li><li data-c="a" data-h="#testimonios"><i>Juliana, IB</i><b>“Ahora cada paso tiene sentido.”</b><em>Lo que dicen los IBs</em></li><li data-c="a" data-h="#recurso"><i>Checklist en PDF</i><b>Los 5 números que todo IB debe medir</b><em>Descárgala en PDF</em></li><li data-c="g" data-h="https://calendly.com/umut-weltrade/30min"><i>Reunión de 30 minutos</i><b>Hablamos de tu comunidad y tus números</b><em>No es una venta: no hay nada que comprar</em></li><li data-c="a" data-h="#testimonios"><i>Emilio M., IB · Colombia</i><b>“Esa estructura fue lo que me permitió crecer.”</b><em>Lo que dicen los IBs</em></li><li data-c="a" data-h="#role-play"><i>Role play 1 a 1</i><b>Practicas con clientes difíciles, en vivo</b><em>Sin grabación, escenario por escenario</em></li><li data-c="g" data-h="#quien-es-umut"><i>IB ACADEMY</i><b>100+ redes de IB acompañadas en Latinoamérica</b><em>Conoce quién está detrás</em></li></ul>
-<a class="toast ntf" id="ntf" href="#" aria-live="polite"><div class="ic" id="ntf-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div><div><span class="nk" id="ntf-k"></span><div class="tt" id="ntf-t"></div><span class="tm" id="ntf-m"></span></div><button class="x" type="button" id="ntf-x" aria-label="Cerrar">×</button></a>
 <div class="mcta"><a href="https://calendly.com/umut-weltrade/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span>Agenda una reunión</span></a></div>
 <script>
 (function(){
